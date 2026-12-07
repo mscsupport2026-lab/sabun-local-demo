@@ -1,5 +1,19 @@
 # 差分ローカル — Word (.docx) ↔ PDF 契約書・規約 完全オフライン比較デモ
 
+> **無料Liteと Pro の違い（先にお読みください）**
+> このページは「差分ローカル」の無料Liteデモです。全処理はブラウザ内（CSP connect-src 'none'）で完結し、文書を外部送信しません。
+
+## 無料Lite（¥0）vs Pro（¥3,980）— 比較表
+| 項目 | 無料Lite（このデモ） | Pro（買い切り ¥3,980） |
+|---|---|---|
+| 価格 | ¥0 | ¥3,980（買い切り・月額なし） |
+| 処理場所 | ブラウザ内・通信ゼロ | 同左（単一HTMLファイル） |
+| 比較機能 | 先頭40段落まで | 段落数無制限・日本語2段階ハイライト |
+| レポート | 画面表示のみ | 監査用HTMLレポート／変更チェックリストCSV出力 |
+| 入手先 | このデモページ | [BOOTH Pro版](https://mg-ventures.booth.pm/items/9258937)（[無料Lite版](https://mg-ventures.booth.pm/items/9258868)） |
+
+![差分ローカル Pro 実画面](assets/screenshot_sabun_local_jp.png)
+
 社外秘の契約書・業務委託基本契約・利用規約・見積書（Word `.docx` / テキスト層付きPDF / テキスト混在OK）を、**クラウドへ一切アップロードせずに**ブラウザ内だけで瞬時に比較できるツール『差分ローカル』の無料1クリック体験版です。
 
 - **今すぐブラウザで試す（登録不要・無料デモ）**：[https://mscsupport2026-lab.github.io/sabun-local-demo/](https://mscsupport2026-lab.github.io/sabun-local-demo/)
