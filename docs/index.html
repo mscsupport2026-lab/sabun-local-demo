@@ -71,6 +71,9 @@
   .btn-cta-sec { display: inline-block; background: rgba(255,255,255,0.12); color: #fff; text-decoration: none; padding: 9px 14px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; border: 1px solid rgba(255,255,255,0.3); }
   .sister-links { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 0.78rem; color: #cbd5e1; }
   .sister-links a { color: #7dd3fc; font-weight: 700; margin-right: 12px; text-decoration: none; }
+  .demo-footer { margin-top: 16px; padding: 12px 14px; text-align: center; font-size: 0.82rem; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px; }
+  .demo-footer a { color: #1d4ed8; font-weight: 700; text-decoration: none; }
+  .demo-footer a:hover { text-decoration: underline; }
 
 </style>
 </head>
@@ -91,7 +94,11 @@
 <main>
   <div class="demo-banner">
     <span><strong>1クリック無料ブラウザ体験版（Lite）：</strong>「契約書サンプルで比較」を押すか、お手元の Word (.docx) / PDF を左右にドロップして今すぐ比較できます（外部送信ゼロ：<code>connect-src 'none'</code>）。</span>
-    <a href="https://mg-ventures.booth.pm/items/9258937" target="_blank" rel="noopener noreferrer">フル版 Pro（¥3,980 買い切り）を見る →</a>
+    <span style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+      <a href="https://github.com/mscsupport2026-lab/sabun-local-demo" target="_blank" rel="noopener noreferrer">GitHub リポジトリ</a>
+      <a href="https://mg-ventures.booth.pm/items/9258868" target="_blank" rel="noopener noreferrer">無料HTML版 Lite (¥0)</a>
+      <a href="https://mg-ventures.booth.pm/items/9258937" target="_blank" rel="noopener noreferrer">フル版 Pro (¥3,980) →</a>
+    </span>
   </div>
   <div class="grid-2">
     <section class="card">
@@ -158,6 +165,7 @@
       MG Ventures 無料オフライン体験デモ：
       <a href="https://mscsupport2026-lab.github.io/kuricho-csv-demo/" target="_blank" rel="noopener noreferrer">クリ帳CSV（BOOTH/販路売上）</a>
       <a href="https://mscsupport2026-lab.github.io/meisai-csv-demo/" target="_blank" rel="noopener noreferrer">明細ローカルCSV（銀行・カードPDF）</a>
+      <a href="https://mscsupport2026-lab.github.io/" target="_blank" rel="noopener noreferrer">無料ローカルツール館（全5ツール）</a>
     </div>
   </section>
 
@@ -167,6 +175,15 @@
     2. <strong>対応範囲</strong>：Word (.docx)、テキスト層付きPDF、プレーンテキスト (.txt / .md) に対応（紙をスキャンした画像PDF・旧Word .doc形式は非対応）。<br>
     3. <strong>免責</strong>：本ツールは文書間のテキスト差分抽出およびレポート出力を補助するソフトウェアであり、法的助言・リーガルレビュー代行を行うものではありません。契約締結前の最終確認は必ず担当者または弁護士等の専門家にて実施してください。
   </div>
+  <footer class="demo-footer">
+    <a href="https://github.com/mscsupport2026-lab/sabun-local-demo" target="_blank" rel="noopener noreferrer">GitHub リポジトリ＆比較表</a>
+    <span>·</span>
+    <a href="https://mg-ventures.booth.pm/items/9258868" target="_blank" rel="noopener noreferrer">無料HTML版 Lite (¥0)</a>
+    <span>·</span>
+    <a href="https://mg-ventures.booth.pm/items/9258937" target="_blank" rel="noopener noreferrer">差分ローカル Pro (¥3,980)</a>
+    <span>·</span>
+    <a href="https://mscsupport2026-lab.github.io/" target="_blank" rel="noopener noreferrer">MG Ventures 無料ローカルツール館</a>
+  </footer>
 </main>
 
 <script>
