@@ -1,46 +1,62 @@
-# 差分ローカル — Word (.docx) ↔ PDF 契約書・規約 完全オフライン比較デモ
+# 差分ローカル — Word (.docx) ↔ PDF 契約書・規約 完全オフライン比較ツール
 
-> **無料Liteと Pro の違い（先にお読みください）**
-> このページは「差分ローカル」の無料Liteデモです。全処理はブラウザ内（CSP connect-src 'none'）で完結し、文書を外部送信しません。
+**社外秘の契約書・業務委託基本契約・利用規約・見積書（Word `.docx` / テキスト層付きPDF / テキスト混在OK）を、クラウドへ一切アップロードせずブラウザだけで精密比較。買い切り・月額サブスクなし。**
 
-## 無料Lite（¥0）vs Pro（¥3,980）— 比較表
-| 項目 | 無料Lite（このデモ） | Pro（買い切り ¥3,980） |
-|---|---|---|
-| 価格 | ¥0 | ¥3,980（買い切り・月額なし） |
-| 処理場所 | ブラウザ内・通信ゼロ | 同左（単一HTMLファイル） |
-| 比較機能 | 先頭40段落まで | 段落数無制限・日本語2段階ハイライト |
-| レポート | 画面表示のみ | 監査用HTMLレポート／変更チェックリストCSV出力 |
-| 入手先 | このデモページ | [BOOTH Pro版](https://mg-ventures.booth.pm/items/9258937)（[無料Lite版](https://mg-ventures.booth.pm/items/9258868)） |
+- 🚀 **[今すぐ試す：1クリック無料デモ（登録不要・先頭40段落）](https://mscsupport2026-lab.github.io/sabun-local-demo/)**
+- 🆓 **[無料オフラインHTML版 Lite（¥0・BOOTH）](https://mg-ventures.booth.pm/items/9258868)**
+- 💼 **[フル版 Pro（¥3,980 買い切り・無制限＋監査HTMLレポート＆チェックリストCSV）](https://mg-ventures.booth.pm/items/9258937)**
 
-![差分ローカル Pro 実画面](assets/screenshot_sabun_local_jp.png)
-
-社外秘の契約書・業務委託基本契約・利用規約・見積書（Word `.docx` / テキスト層付きPDF / テキスト混在OK）を、**クラウドへ一切アップロードせずに**ブラウザ内だけで瞬時に比較できるツール『差分ローカル』の無料1クリック体験版です。
-
-- **今すぐブラウザで試す（登録不要・無料デモ）**：[https://mscsupport2026-lab.github.io/sabun-local-demo/](https://mscsupport2026-lab.github.io/sabun-local-demo/)
-- **有料フル版 Pro（¥3,980 買い切り・無制限＋監査HTMLレポート＆チェックリストCSV）**：[https://mg-ventures.booth.pm/items/9258937](https://mg-ventures.booth.pm/items/9258937)
-- **無料オフラインHTML版 Lite（¥0・BOOTH）**：[https://mg-ventures.booth.pm/items/9258868](https://mg-ventures.booth.pm/items/9258868)
-- **解説記事（note）**：[https://note.com/hiroshima1989/n/n1a66de00a753](https://note.com/hiroshima1989/n/n1a66de00a753)
+![差分ローカル 実行プレビュー](assets/sabun-local-preview.png)
 
 ---
 
-## 主な特徴
+## 外部送信ゼロを「5秒で自分で検証」できます
 
-- **外部送信ゼロを技術的に強制**：`Content-Security-Policy: connect-src 'none'`＋純JS `.docx` 解析＋Mozilla PDF.js（Apache 2.0）＆日本語CMap 9種をローカル内蔵。
-- **Word（`.docx`）↔ PDF の異形式比較に強い**：全角/半角・連続空白ノイズを自動吸収し、委託料（`100,000円` → `１２０，０００円`）や解約通知期限・賠償上限などの「こっそり書き換えられた条項」だけを精密ハイライト。
-- **変更履歴の削除テキスト（`<w:del>`）を自動除外**：Word の変更履歴で消した古い文言がゴースト混入する事故を防止。
-- **無料デモ（先頭40段落）vs フル版 Pro（¥3,980 買い切り）**：
-  - 無料デモ：先頭40段落までの比較・サンプル契約書1クリック体験
-  - フル版 Pro：段落数無制限 ＋ **そのままメール添付・PDF印刷できる差分監査HTMLレポート** ＋ **変更点チェックリストCSV** 出力
+単なる「クライアント側処理」のうたい文句ではなく、単一 HTML（約 3.3 MB・純 JS PKZIP `.docx` パーサー＋Mozilla PDF.js＆日本語 CMap 9 種内蔵）へ厳格な CSP を強制しています。
 
-> **ご注意**：Word（`.docx`）、テキスト層付きPDF、`.txt`/`.md` に対応（スキャン画像PDF・旧 `.doc` は非対応）。
-> **免責**：本ツールはテキスト差分抽出・レポート生成ツールであり、法的助言・リーガルレビュー代行は行いません。
+```html
+<meta http-equiv="Content-Security-Policy"
+  content="default-src 'none'; script-src 'unsafe-inline' blob:; worker-src blob:; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+```
+
+1. **[無料デモ](https://mscsupport2026-lab.github.io/sabun-local-demo/)**（またはダウンロードしたローカル HTML）を開く。
+2. ブラウザの **DevTools → Network → Clear** を押す（または機内モードにする）。
+3. サンプル契約書またはお手元の `.docx` / `.pdf` で比較を実行し、**外部通信 0 件（0 bytes）** を確認。
 
 ---
 
-## MG Ventures の他の無料オフラインデモ
+## 買い切り ¥3,980 が選ばれる理由（2026年12月公式実測比）
 
-- **クリ帳CSV ローカル**（BOOTH / ココナラ / FANBOX / Gumroad → 会計3社CSV）：[https://mscsupport2026-lab.github.io/kuricho-csv-demo/](https://mscsupport2026-lab.github.io/kuricho-csv-demo/)
-- **明細ローカルCSV**（銀行・クレカ明細PDF/CSV → 残高照合＆会計3社CSV）：[https://mscsupport2026-lab.github.io/meisai-csv-demo/](https://mscsupport2026-lab.github.io/meisai-csv-demo/)
-- ✍️ [国内電子契約4社 3年コスト＆送信従量シミュレーター（無料）](https://mscsupport2026-lab.github.io/jp-esign-cost-watch/)
+- Adobe Acrobat Standard にはファイル比較機能がなく、**Acrobat Pro（年間月払 2,530円・3年累計 91,080円／月々プラン 3年 138,600円税込＋50%早期解約料）** が必要です。
+- 契約書の Word ↔ PDF 差分比較だけなら、買い切り **差分ローカル Pro（¥3,980・月額0円）** で 3 年累計 **87,100円〜134,620円節約** できます（購入後 14 日以内の不具合無償修正対応・v1.x 無料アップデート付）。
 
-- 国内PDF比較・編集ソフト4社「3年累計＆Adobe解約料」コスト比較：https://mscsupport2026-lab.github.io/jp-pdf-compare-watch/
+---
+
+## 無料デモ / Lite（¥0） vs. フル版 Pro（¥3,980 買い切り）
+
+| 機能 | 無料デモ / Lite（¥0） | 差分ローカル Pro（¥3,980 買い切り） |
+| :--- | :---: | :---: |
+| 外部通信ゼロ（CSP `connect-src 'none'`・機内モード動作） | ○ | ○ |
+| Word（`.docx`）↔ PDF ↔ テキスト混在比較 | ○ | ○ |
+| Word 変更履歴 `<w:del>` 幽霊テキスト自動除外＆全角半角ノイズ吸収 | ○ | ○ |
+| 比較できる段落数 | 先頭 40 段落まで | **無制限** |
+| **差分監査 HTML レポート出力**（そのまま共有・PDF印刷対応） | — | **○** |
+| **レビューチェックリスト CSV 出力**（Excel / スプレッドシート対応） | — | **○** |
+| 単一ポータブル HTML（Win / Mac / Linux 永続利用・v1.x 無料更新） | Lite 版（¥0） | **Pro 版（14日不具合無償修正対応）** |
+
+---
+
+## 正直な制限事項・免責
+
+- Word（`.docx`）、テキスト層付き PDF、`.txt` / `.md` に対応。スキャン画像のみの PDF（OCR 必須）および旧バイナリ `.doc` は非対応です（テキスト層のない PDF は「変更0件」と誤判定せず明示エラーを返します）。
+- フル PDF 編集ソフトではありません。本ツールはテキスト差分抽出補助であり、法的助言・リーガルレビュー代行を行うものではありません。
+
+---
+
+## 関連する無料シミュレーター・技術解説（全14ツール）
+
+- 📄 **[国内PDF比較・編集ソフト4社「3年累計＆Adobe解約料」コスト比較シミュレーター（無料）](https://mscsupport2026-lab.github.io/jp-pdf-compare-watch/)**
+- ✍️ **[国内電子契約4社「3年累計＆1通従量課金」コスト比較シミュレーター（無料）](https://mscsupport2026-lab.github.io/jp-esign-cost-watch/)**
+- 📘 **[技術解説：Word `.docx` ↔ PDF 契約書差分チェッカーの純JS実装（Zenn）](https://zenn.dev/mg_ventures/articles/4853760c4f2352)**
+- 📝 **[実務ガイド：契約書のこっそり書き換えを外部送信ゼロで見抜く方法（note）](https://note.com/hiroshima1989/n/n1a66de00a753)**
+- 🛠️ **[MG Ventures 無料ローカルツール館（全14ツール一覧）](https://mscsupport2026-lab.github.io/)**
