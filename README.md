@@ -42,3 +42,5 @@
 - **クリ帳CSV ローカル**（BOOTH / ココナラ / FANBOX / Gumroad → 会計3社CSV）：[https://mscsupport2026-lab.github.io/kuricho-csv-demo/](https://mscsupport2026-lab.github.io/kuricho-csv-demo/)
 - **明細ローカルCSV**（銀行・クレカ明細PDF/CSV → 残高照合＆会計3社CSV）：[https://mscsupport2026-lab.github.io/meisai-csv-demo/](https://mscsupport2026-lab.github.io/meisai-csv-demo/)
 - ✍️ [国内電子契約4社 3年コスト＆送信従量シミュレーター（無料）](https://mscsupport2026-lab.github.io/jp-esign-cost-watch/)
+
+- 国内PDF比較・編集ソフト4社「3年累計＆Adobe解約料」コスト比較：https://mscsupport2026-lab.github.io/jp-pdf-compare-watch/
