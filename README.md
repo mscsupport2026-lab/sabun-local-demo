@@ -4,7 +4,7 @@
 
 - 🚀 **[今すぐ試す：1クリック無料デモ（登録不要・先頭40段落）](https://mscsupport2026-lab.github.io/sabun-local-demo/)**
 - 🆓 **[無料オフラインHTML版 Lite（¥0・BOOTH）](https://mg-ventures.booth.pm/items/9258868)**
-- 💼 **[フル版 Pro（¥3,980 買い切り・無制限＋監査HTMLレポート＆チェックリストCSV）](https://mg-ventures.booth.pm/items/9258937)**
+- 💼 **[フル版 Pro（先着20名モニター特価 ¥1,980・通常¥3,980・無制限＋監査HTMLレポート＆チェックリストCSV）](https://mg-ventures.booth.pm/items/9258937)**
 
 ![差分ローカル 実行プレビュー](assets/sabun-local-preview.png)
 
