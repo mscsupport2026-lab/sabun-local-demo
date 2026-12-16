@@ -1,5 +1,9 @@
 # 差分ローカル — Word (.docx) ↔ PDF 契約書・規約 完全オフライン比較ツール
 
+![差分ローカル Pro 6秒デモ](https://raw.githubusercontent.com/mscsupport2026-lab/sabun-local-demo/main/assets/demo_sabun_local_jp.gif)
+
+> **▶ まずは無料でお試し（外部通信ゼロ）**：[1クリックWebデモ](https://mscsupport2026-lab.github.io/sabun-local-demo/) ／ [BOOTH 上段「¥0 無料お試し版 Lite」（Pro 先着20名 ¥1,980）](https://mg-ventures.booth.pm/items/9258937)
+
 **社外秘の契約書・業務委託基本契約・利用規約・見積書（Word `.docx` / テキスト層付きPDF / テキスト混在OK）を、クラウドへ一切アップロードせずブラウザだけで精密比較。買い切り・月額サブスクなし。**
 
 - 🚀 **[今すぐ試す：1クリック無料デモ（登録不要・先頭40段落）](https://mscsupport2026-lab.github.io/sabun-local-demo/)**
