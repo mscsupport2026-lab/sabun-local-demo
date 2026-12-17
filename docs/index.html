@@ -61,6 +61,22 @@
   .disclaimer { margin-top: 20px; padding: 14px 16px; background: #f1f5f9; border-radius: 10px; font-size: 0.78rem; color: #475569; }
   .hidden { display: none !important; }
 
+    /* === A4 Print Optimization (MG Ventures Standard) === */
+    @page { size: A4 portrait; margin: 10mm; }
+    @media print {
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; box-shadow: none !important; }
+      html, body { background: #ffffff !important; color: #0f172a !important; font-size: 9pt !important; margin: 0 !important; padding: 0 !important; }
+      div, section, main, article { overflow: visible !important; max-height: none !important; }
+      .wrap, .container, main { max-width: 100% !important; width: 100% !important; margin: 0 !important; padding: 0 !important; }
+      button, .btn, .btn-primary, .btn-secondary, .drop-zone, .dropzone, .upload-zone, .tabs, .tab-bar, .filter-bar, .actions, .cta-box, .upsell, .promo-banner, .no-print, input[type="file"] { display: none !important; }
+      header, .hero { padding: 10px 14px !important; margin-bottom: 10px !important; border-radius: 6px !important; }
+      h1, h2, h3 { break-after: avoid !important; page-break-after: avoid !important; }
+      .card, .panel, .kpi, .stat, tr { break-inside: avoid !important; page-break-inside: avoid !important; }
+      table { width: 100% !important; max-width: 100% !important; border-collapse: collapse !important; font-size: 8pt !important; }
+      thead { display: table-header-group !important; }
+      th, td { padding: 4px 5px !important; overflow-wrap: anywhere !important; word-break: break-word !important; }
+    }
+
   .demo-banner { background: #ecfdf5; border: 1px solid #34d399; color: #065f46; border-radius: 10px; padding: 10px 14px; margin-bottom: 16px; font-size: 0.84rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
   .demo-banner a { color: #065f46; font-weight: 800; }
   .upsell-box { margin-top: 18px; padding: 18px 20px; border-radius: 12px; background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fff; border: 1px solid #38bdf8; box-shadow: 0 6px 18px rgba(15,23,42,0.12); }
@@ -74,6 +90,7 @@
   .demo-footer { margin-top: 16px; padding: 12px 14px; text-align: center; font-size: 0.82rem; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px; }
   .demo-footer a { color: #1d4ed8; font-weight: 700; text-decoration: none; }
   .demo-footer a:hover { text-decoration: underline; }
+  @media print { .demo-banner, .upsell-box, .demo-footer { display: none !important; } .tag { white-space: nowrap !important; } }
 
 </style>
 </head>
@@ -97,7 +114,7 @@
     <span style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
       <a href="https://github.com/mscsupport2026-lab/sabun-local-demo" target="_blank" rel="noopener noreferrer">GitHub リポジトリ</a>
       <a href="https://mg-ventures.booth.pm/items/9258868" target="_blank" rel="noopener noreferrer">無料HTML版 Lite (¥0)</a>
-      <a href="https://mg-ventures.booth.pm/items/9258937" target="_blank" rel="noopener noreferrer">フル版 Pro (先着20名 ¥1,980・通常¥3,980) →</a>
+      <a href="https://mg-ventures.booth.pm/items/9258937" target="_blank" rel="noopener noreferrer">フル版 Pro (先着5名 ¥500〜・通常¥3,980) →</a>
     </span>
   </div>
   <div class="grid-2">
@@ -152,12 +169,12 @@
   <section class="upsell-box">
     <h3>長文契約書の無制限比較＋差分監査HTMLレポート＆チェックリストCSVが必要な方へ</h3>
     <p>
-      有料フル版<strong>『差分ローカル Pro（通常¥3,980 → 先着20名モニター特価 ¥1,980 買切・50% OFF・月額0円）』</strong>では、段落数無制限の比較に加え、
+      有料フル版<strong>『差分ローカル Pro（通常¥3,980 → 先着5名モニター枠 ¥500／枠終了後は先着20名 ¥1,980・買切・月額0円）』</strong>では、段落数無制限の比較に加え、
       そのままメール添付・PDF印刷できる<strong>「差分監査レポート（単一HTML）」</strong>と、社内レビュー表にそのまま貼れる<strong>「変更点チェックリストCSV」</strong>をワンクリック出力できます。
       ローカル単一HTMLファイルのため、機密契約書を社外クラウドに一切出さず永続利用できます。
     </p>
     <div class="upsell-actions">
-      <a class="btn-cta-pro" href="https://mg-ventures.booth.pm/items/9258937" target="_blank" rel="noopener noreferrer">BOOTH でフル版 Pro（先着20名 ¥1,980・通常¥3,980）を見る →</a>
+      <a class="btn-cta-pro" href="https://mg-ventures.booth.pm/items/9258937" target="_blank" rel="noopener noreferrer">BOOTH でフル版 Pro（先着5名 ¥500〜・通常¥3,980）を見る →</a>
       <a class="btn-cta-sec" href="https://mg-ventures.booth.pm/items/9258868" target="_blank" rel="noopener noreferrer">オフラインHTML版 Lite（¥0）をダウンロード</a>
       <a class="btn-cta-sec" href="https://note.com/hiroshima1989/n/n1a66de00a753" target="_blank" rel="noopener noreferrer">契約書の安全な比較ガイド（note）</a>
     </div>
@@ -180,7 +197,7 @@
     <span>·</span>
     <a href="https://mg-ventures.booth.pm/items/9258868" target="_blank" rel="noopener noreferrer">無料HTML版 Lite (¥0)</a>
     <span>·</span>
-    <a href="https://mg-ventures.booth.pm/items/9258937" target="_blank" rel="noopener noreferrer">差分ローカル Pro (先着20名 ¥1,980・通常¥3,980)</a>
+    <a href="https://mg-ventures.booth.pm/items/9258937" target="_blank" rel="noopener noreferrer">差分ローカル Pro (先着5名 ¥500〜・通常¥3,980)</a>
     <span>·</span>
     <a href="https://mscsupport2026-lab.github.io/" target="_blank" rel="noopener noreferrer">MG Ventures 無料ローカルツール館</a>
   </footer>
@@ -642,6 +659,14 @@ function escCsv(v) {
   return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 
+function escCsvSafeText(v) {
+  let s = v === null || v === undefined ? "" : String(v);
+  if (/^[=+\-@\t\r]/.test(s)) {
+    s = "'" + s;
+  }
+  return escCsv(s);
+}
+
 function renderInlineHtml(inlineDiff, side = "both") {
   return (inlineDiff || [])
     .map((seg) => {
@@ -689,34 +714,48 @@ function exportAuditHtmlReport(diffResult, meta = {}) {
 <meta charset="UTF-8">
 <title>文書差分レポート — ${escHtml(oldName)} vs ${escHtml(newName)}</title>
 <style>
-  body { font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", sans-serif; color: #0f172a; margin: 24px; line-height: 1.6; }
-  h1 { font-size: 1.3rem; margin: 0 0 8px; }
-  .meta { font-size: 0.84rem; color: #475569; margin-bottom: 16px; background: #f8fafc; padding: 12px 14px; border: 1px solid #cbd5e1; border-radius: 8px; }
-  .stats { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
-  .stat { padding: 8px 14px; border-radius: 8px; font-weight: 700; font-size: 0.88rem; border: 1px solid #cbd5e1; background: #fff; }
-  table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
-  th, td { border: 1px solid #cbd5e1; padding: 8px 10px; vertical-align: top; text-align: left; }
-  th { background: #f1f5f9; }
-  .c-idx { width: 42px; text-align: center; color: #64748b; }
-  .c-kind { width: 76px; text-align: center; }
-  .c-old, .c-new { width: 44%; word-break: break-word; }
+  @page { size: A4 landscape; margin: 10mm; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", sans-serif; color: #0f172a; margin: 20px; line-height: 1.55; }
+  .head-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; }
+  h1 { font-size: 1.25rem; margin: 0; }
+  .btn-print { padding: 8px 16px; border-radius: 8px; border: 1px solid #0f766e; background: #0f766e; color: #fff; font-weight: 700; font-size: 0.86rem; cursor: pointer; }
+  .meta { font-size: 0.82rem; color: #475569; margin-bottom: 12px; background: #f8fafc; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 8px; }
+  .stats { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+  .stat { padding: 6px 12px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; border: 1px solid #cbd5e1; background: #fff; }
+  table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 0.82rem; }
+  thead { display: table-header-group; }
+  tr { break-inside: avoid; page-break-inside: avoid; }
+  th, td { border: 1px solid #cbd5e1; padding: 7px 9px; vertical-align: top; text-align: left; }
+  th { background: #f1f5f9; font-weight: 700; }
+  .c-idx, th.c-idx { width: 44px; text-align: center; color: #64748b; white-space: nowrap; }
+  .c-kind, th.c-kind { width: 88px; text-align: center; white-space: nowrap; }
+  .c-old, .c-new { overflow-wrap: anywhere; word-break: break-word; }
   .ln { font-size: 0.72rem; color: #64748b; font-weight: 700; }
   .row-modified { background: #fffbeb; }
   .row-added { background: #ecfdf5; }
   .row-deleted { background: #fef2f2; }
-  .badge { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; }
-  .b-modified { background: #fde68a; color: #92400e; }
-  .b-added { background: #a7f3d0; color: #065f46; }
-  .b-deleted { background: #fecaca; color: #991b1b; }
-  .b-equal { background: #e2e8f0; color: #475569; }
-  .d-del { background: #fecaca; color: #991b1b; text-decoration: line-through; padding: 1px 2px; border-radius: 3px; }
-  .d-ins { background: #bbf7d0; color: #065f46; text-decoration: none; font-weight: 700; padding: 1px 2px; border-radius: 3px; }
-  .foot { margin-top: 20px; font-size: 0.76rem; color: #64748b; }
-  @media print { body { margin: 8mm; } }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; white-space: nowrap; }
+  .b-modified { background: #fde68a; color: #92400e; border: 1px solid #f59e0b; }
+  .b-added { background: #a7f3d0; color: #065f46; border: 1px solid #10b981; }
+  .b-deleted { background: #fecaca; color: #991b1b; border: 1px solid #ef4444; }
+  .b-equal { background: #e2e8f0; color: #475569; border: 1px solid #cbd5e1; }
+  .d-del { background: #fecaca; color: #991b1b; text-decoration: line-through; padding: 1px 3px; border-radius: 3px; }
+  .d-ins { background: #bbf7d0; color: #065f46; text-decoration: none; border-bottom: 1.5px solid #065f46; font-weight: 700; padding: 1px 3px; border-radius: 3px; }
+  .foot { margin-top: 16px; font-size: 0.74rem; color: #64748b; break-inside: avoid; page-break-inside: avoid; }
+  @media print {
+    body { margin: 0; font-size: 9pt; line-height: 1.45; }
+    .no-print { display: none !important; }
+    table { font-size: 8.5pt; }
+    th, td { padding: 5px 7px; }
+  }
 </style>
 </head>
 <body>
-  <h1>文書差分チェックレポート（差分ローカル Pro 生成）</h1>
+  <div class="head-row">
+    <h1>文書差分チェックレポート（差分ローカル Pro 生成）</h1>
+    <button type="button" class="btn-print no-print" onclick="window.print()">A4印刷 / PDF保存</button>
+  </div>
   <div class="meta">
     <div><strong>旧文書（比較元）:</strong> ${escHtml(oldName)}</div>
     <div><strong>新文書（比較先）:</strong> ${escHtml(newName)}</div>
@@ -730,7 +769,8 @@ function exportAuditHtmlReport(diffResult, meta = {}) {
     <div class="stat">一致段落: ${stats.equalCount} 件</div>
   </div>
   <table>
-    <thead><tr><th>No</th><th>種別</th><th>旧文書（${escHtml(oldName)}）</th><th>新文書（${escHtml(newName)}）</th></tr></thead>
+    <colgroup><col style="width:44px"><col style="width:88px"><col><col></colgroup>
+    <thead><tr><th class="c-idx">No</th><th class="c-kind">種別</th><th class="c-old">旧文書（${escHtml(oldName)}）</th><th class="c-new">新文書（${escHtml(newName)}）</th></tr></thead>
     <tbody>${trs || '<tr><td colspan="4" style="text-align:center;">差分は検出されませんでした。</td></tr>'}</tbody>
   </table>
   <div class="foot">※本レポートは『差分ローカル Pro』（MG Ventures）により完全オフライン環境で生成されました。法務上の最終判断・契約確認は必ず担当者・専門家にて実施してください。</div>
@@ -739,7 +779,7 @@ function exportAuditHtmlReport(diffResult, meta = {}) {
 }
 
 /**
- * 変更箇所レビューチェックリストCSV（UTF-8 BOM付）
+ * 変更箇所レビューチェックリストCSV（UTF-8 BOM付・Excel数式誤認防止済）
  */
 function exportChangesChecklistCsv(diffResult) {
   const kindLabel = { modified: "変更", added: "追加", deleted: "削除" };
@@ -758,7 +798,7 @@ function exportChangesChecklistCsv(diffResult) {
       "",
     ]);
   }
-  return "\uFEFF" + rows.map((row) => row.map(escCsv).join(",")).join("\r\n") + "\r\n";
+  return "\uFEFF" + rows.map((row, rIdx) => row.map((cell, cIdx) => (rIdx > 0 && (cIdx === 4 || cIdx === 5 || cIdx === 7) ? escCsvSafeText(cell) : escCsv(cell))).join(",")).join("\r\n") + "\r\n";
 }
 
 
