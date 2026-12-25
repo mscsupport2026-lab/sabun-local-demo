@@ -1211,8 +1211,8 @@ function exportChangesChecklistCsv(diffResult) {
           : "「契約書サンプルで比較」を押すと、実際の検出結果を確認できます。";
         $("proDialogDesc").textContent = info.desc;
         $("proDialogSample").textContent = info.sample;
-        $("proDialogBundleHint").textContent =
-          "※契約書や見積書は一切外部送信されません（CSP connect-src 'none'）。マスクローカルとの法人セキュリティ2点セットもショップ内でご案内しています。";
+        $("proDialogBundleHint").innerHTML =
+          '※契約書・見積書は外部送信ゼロ（CSP connect-src \'none\'）。<br>🎁 <strong>お得な買い切りセット：</strong><a href="https://mg-ventures.booth.pm/items/9507246" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;font-weight:700;">法人・士業 AI匿名化＆契約書比較 2点セット（¥2,980〜 / 法人5席¥24,800）</a> ／ <a href="https://mg-ventures.booth.pm/items/9507213" target="_blank" rel="noopener noreferrer" style="color:#0f766e;font-weight:700;">確定申告3点パック（¥2,980）</a>';
         if (typeof dlg.showModal === "function") dlg.showModal();
       }
 
