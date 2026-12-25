@@ -72,6 +72,26 @@
   .upsell-footer a:hover { text-decoration: underline; }
   .upsell-footer .btn-pro-link { background: #1d4ed8; color: #fff; padding: 6px 12px; border-radius: 7px; text-decoration: none; font-weight: 700; }
   .upsell-footer .btn-pro-link:hover { background: #1e40af; text-decoration: none; }
+  .btn-pro-lock { background: #f8fafc; color: #1e3a8a; border: 1.5px dashed #60a5fa; font-weight: 700; }
+  .btn-pro-lock:hover, .btn-pro-lock:focus-visible { background: #eff6ff; border-color: #1d4ed8; color: #1d4ed8; }
+  .post-run-pro-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px; margin: 0 0 12px; padding: 11px 14px; border-radius: 10px; background: linear-gradient(135deg, #eff6ff 0%, #ecfdf5 100%); border: 1.5px solid #3b82f6; color: #0f172a; font-size: 0.84rem; }
+  .post-run-pro-bar[hidden] { display: none !important; }
+  .post-run-pro-bar .pr-msg { flex: 1 1 320px; line-height: 1.5; }
+  .post-run-pro-bar .pr-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .post-run-pro-bar a.pr-cta { display: inline-block; background: #1d4ed8; color: #fff; text-decoration: none; padding: 7px 13px; border-radius: 7px; font-weight: 700; font-size: 0.82rem; }
+  .post-run-pro-bar a.pr-cta:hover { background: #1e40af; }
+  .post-run-pro-bar button.pr-dismiss { background: transparent; border: 1px solid #cbd5e1; color: #475569; padding: 5px 9px; font-size: 0.78rem; border-radius: 6px; }
+  dialog.pro-dialog { max-width: min(560px, calc(100vw - 28px)); width: 100%; padding: 0; border: 1.5px solid #93c5fd; border-radius: 14px; box-shadow: 0 22px 50px rgba(15, 23, 42, 0.28); background: #fff; color: #0f172a; }
+  dialog.pro-dialog:modal { overscroll-behavior: contain; }
+  dialog.pro-dialog::backdrop { background: rgba(15, 23, 42, 0.56); backdrop-filter: blur(2px); overflow: hidden; overscroll-behavior: contain; }
+  .pro-dialog-head { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fff; padding: 15px 20px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .pro-dialog-head h1 { margin: 0; font-size: 1.02rem; line-height: 1.35; }
+  .pro-dialog-body { padding: 16px 20px; font-size: 0.86rem; line-height: 1.6; }
+  .pro-dialog-stat { background: #ecfdf5; border: 1px solid #6ee7b7; color: #065f46; border-radius: 8px; padding: 9px 12px; margin: 0 0 10px; font-size: 0.83rem; font-weight: 700; }
+  .pro-dialog-sample { background: #0f172a; color: #e2e8f0; border-radius: 8px; padding: 10px 12px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.75rem; overflow-x: auto; white-space: pre; margin: 10px 0 12px; }
+  .pro-dialog-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 20px 16px; border-top: 1px solid #e2e8f0; background: #f8fafc; }
+  .pro-dialog-actions a.dlg-cta { display: inline-block; background: #1d4ed8; color: #fff; text-decoration: none; padding: 9px 16px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; }
+  .pro-dialog-actions a.dlg-cta:hover { background: #1e40af; }
   .hidden { display: none !important; }
 
     /* === A4 Print Optimization (MG Ventures Standard v1.2) === */
@@ -81,7 +101,7 @@
       html, body { background: #ffffff !important; color: #0f172a !important; font-size: 9pt !important; margin: 0 !important; padding: 0 !important; }
       div, section, main, article { overflow: visible !important; max-height: none !important; }
       .wrap, .container, main { max-width: 100% !important; width: 100% !important; margin: 0 !important; padding: 0 !important; }
-      button, .btn, .btn-primary, .btn-secondary, .drop-zone, .dropzone, .upload-zone, .tabs, .tab-bar, .filter-bar, .actions, .cta-box, .upsell, .upsell-box, .upsell-footer, .demo-banner, .demo-footer, .promo-banner, .no-print, input[type="file"] { display: none !important; }
+      button, .btn, .btn-primary, .btn-secondary, .btn-pro-lock, .drop-zone, .dropzone, .upload-zone, .tabs, .tab-bar, .filter-bar, .actions, .cta-box, .upsell, .upsell-box, .upsell-footer, .post-run-pro-bar, dialog.pro-dialog, .demo-banner, .demo-footer, .promo-banner, .no-print, input[type="file"] { display: none !important; }
       .tag { white-space: nowrap !important; }
       header, .hero { padding: 10px 14px !important; margin-bottom: 10px !important; border-radius: 6px !important; }
       h1, h2, h3 { break-after: avoid !important; page-break-after: avoid !important; }
@@ -153,8 +173,8 @@
       <div class="btn-row">
         <button id="btnCompare" type="button" class="primary">差分を比較する</button>
         <button id="btnClear" type="button" class="danger">クリア</button>
-        <button type="button" disabled title="フル版Proで解放">差分HTMLレポート出力（Pro版）</button>
-        <button type="button" disabled title="フル版Proで解放">変更点CSV出力（Pro版）</button>
+        <button type="button" class="btn-pro-lock" data-pro-feature="auditHtml">🔒 差分HTMLレポート出力（Proプレビュー）</button>
+        <button type="button" class="btn-pro-lock" data-pro-feature="auditCsv">🔒 変更点CSV出力（Proプレビュー）</button>
       </div>
       <div class="btn-row">
         <label class="chk"><input id="optIgnoreWidth" type="checkbox" checked>全角/半角・連続空白の揺れを吸収（PDF↔Word推奨）</label>
@@ -164,6 +184,14 @@
     </div>
 
     <div id="alerts"></div>
+    <div id="postRunProBar" class="post-run-pro-bar no-print" role="status" aria-live="polite" hidden>
+      <div id="postRunProMsg" class="pr-msg"></div>
+      <div class="pr-actions">
+        <button id="btnPostRunPreview" type="button" class="btn-pro-lock" data-pro-feature="overview">🔒 レポート出力プレビュー</button>
+        <a class="pr-cta" href="https://mg-ventures.booth.pm/items/9258937" target="_blank" rel="noopener noreferrer">BOOTHでPro版を見る →</a>
+        <button id="btnDismissProBar" type="button" class="pr-dismiss" aria-label="案内を閉じる">×</button>
+      </div>
+    </div>
     <div class="kpi-grid">
       <div class="kpi"><div class="label">変更箇所合計</div><div class="val" id="kpiChanges">0 件</div></div>
       <div class="kpi"><div class="label">文言・数値の変更</div><div class="val" id="kpiMod">0 件</div></div>
@@ -208,6 +236,24 @@
     2. <strong>対応範囲</strong>：Word (.docx)、テキスト層付きPDF、プレーンテキスト (.txt / .md) に対応（紙をスキャンした画像PDF・旧Word .doc形式は非対応）。<br>
     3. <strong>免責</strong>：本ツールは文書間のテキスト差分抽出およびレポート出力を補助するソフトウェアであり、法的助言・リーガルレビュー代行を行うものではありません。契約締結前の最終確認は必ず担当者または弁護士等の専門家にて実施してください。
   </div>
+  <dialog id="proPreviewDialog" class="pro-dialog no-print" closedby="any" aria-labelledby="proDialogTitle">
+    <div class="pro-dialog-head">
+      <h1 id="proDialogTitle">差分ローカル Pro — 出力プレビュー</h1>
+      <button id="btnCloseProX" type="button" aria-label="閉じる" style="background:rgba(255,255,255,0.16);color:#fff;border:1px solid rgba(255,255,255,0.35);padding:4px 10px;border-radius:6px;font-weight:700;">✕</button>
+    </div>
+    <div class="pro-dialog-body">
+      <div id="proDialogStat" class="pro-dialog-stat"></div>
+      <p id="proDialogDesc" style="margin:0 0 8px;"></p>
+      <pre id="proDialogSample" class="pro-dialog-sample"></pre>
+      <p id="proDialogBundleHint" style="margin:0; font-size:0.8rem; color:#475569;"></p>
+    </div>
+    <div class="pro-dialog-actions">
+      <a class="dlg-cta" href="https://mg-ventures.booth.pm/items/9258937" target="_blank" rel="noopener noreferrer">BOOTHで差分ローカル Pro（買切・月額0円）を見る →</a>
+      <form method="dialog" style="margin:0;">
+        <button id="btnCloseProDlg" type="submit" value="close" autofocus>無料体験を続ける</button>
+      </form>
+    </div>
+  </dialog>
     <footer class="demo-footer no-print">
     <a href="https://github.com/mscsupport2026-lab/sabun-local-demo" target="_blank" rel="noopener noreferrer">GitHub リポジトリ＆比較表</a>
     <span>·</span>
@@ -963,6 +1009,8 @@ function exportChangesChecklistCsv(diffResult) {
       if (IS_PRO) {
         $("btnExportHtml").disabled = true;
         $("btnExportCsv").disabled = true;
+      } else if (typeof updatePostRunProBar === "function") {
+        updatePostRunProBar(null);
       }
       return;
     }
@@ -1000,6 +1048,8 @@ function exportChangesChecklistCsv(diffResult) {
     if (IS_PRO) {
       $("btnExportHtml").disabled = false;
       $("btnExportCsv").disabled = false;
+    } else if (typeof updatePostRunProBar === "function") {
+      updatePostRunProBar(diff.stats);
     }
 
     const onlyChanges = $("optOnlyChanges").checked;
@@ -1109,6 +1159,86 @@ function exportChangesChecklistCsv(diffResult) {
       const csv = exportChangesChecklistCsv(state.lastDiff);
       downloadBlob(csv, "sabun_changes_checklist_" + stamp() + ".csv", "text/csv;charset=utf-8");
     });
+  } else {
+    let proBarDismissed = false;
+    function updatePostRunProBar(stats) {
+      const bar = $("postRunProBar");
+      const msg = $("postRunProMsg");
+      if (!bar || !msg) return;
+      if (!stats || proBarDismissed) {
+        bar.hidden = true;
+        return;
+      }
+      msg.innerHTML =
+        "<strong>✨ 差分比較が完了しました（変更 " +
+        stats.totalChanges +
+        "件：修正" +
+        stats.modifiedCount +
+        "・追加" +
+        stats.addedCount +
+        "・削除" +
+        stats.deletedCount +
+        "）</strong>：このまま稟議・メール添付できるA4印刷対応の監査HTMLレポート＆変更点CSV、および41段落超の無制限比較はフル版 Pro（買い切り・月額0円）で解放されます。";
+      bar.hidden = false;
+    }
+
+    const dlg = $("proPreviewDialog");
+    if (dlg) {
+      const PRO_INFO = {
+        auditHtml: {
+          title: "差分監査レポート（単一HTML / A4印刷PDF用・Pro版）",
+          desc: "比較日時・旧/新ファイル名・変更件数サマリー・文字単位ハイライト付き新旧対照表を1つの自己完結HTMLとして出力。メール添付やブラウザ印刷→A4 PDF保存にそのまま使えます。",
+          sample: "【差分監査レポート】業務委託契約書_v1.docx vs v2.pdf\n変更合計: 4件（変更3 / 追加1 / 削除0）\n・第3条：月額 100,000円→120,000円 / 翌月末→翌々月末払い\n・第7条：賠償上限 直近3か月→直近12か月分",
+        },
+        auditCsv: {
+          title: "変更点チェックリストCSV（UTF-8 BOM・Pro版）",
+          desc: "変更された条項だけを一覧化したExcel/スプレッドシート対応CSVを出力。法務レビューや上長承認の「確認済チェック列・コメント列」としてすぐ使えます。",
+          sample: "No,種別,旧段落番号,新段落番号,旧テキスト,新テキスト,レビュー確認\n1,変更,3,3,月額 100,000円・翌月末払い,月額 120,000円・翌々月末払い,[ ]\n2,追加,,6,,第6条（秘密保持・再委託禁止）...,[ ]",
+        },
+        overview: {
+          title: "差分ローカル Pro（買い切り・月額0円）",
+          desc: "無料版と同じ外部送信0バイトのオフライン比較エンジンで、40段落の上限を完全解除し、監査HTMLレポート＆変更点チェックリストCSV出力を解放します。",
+          sample: "対象形式：Word (.docx) / テキスト層付PDF / テキスト混在比較（段落数無制限）\n出力形式：A4印刷対応 差分監査HTMLレポート / 変更点チェックリストCSV",
+        },
+      };
+
+      function openProDialog(key) {
+        const info = PRO_INFO[key] || PRO_INFO.overview;
+        $("proDialogTitle").textContent = info.title;
+        const st = state.lastDiff ? state.lastDiff.stats : null;
+        $("proDialogStat").textContent = st
+          ? "現在の検出差分：" + st.totalChanges + "件 → Pro版ならこのまま1クリックで監査HTMLレポート・CSVへ出力できます。"
+          : "「契約書サンプルで比較」を押すと、実際の検出結果を確認できます。";
+        $("proDialogDesc").textContent = info.desc;
+        $("proDialogSample").textContent = info.sample;
+        $("proDialogBundleHint").textContent =
+          "※契約書や見積書は一切外部送信されません（CSP connect-src 'none'）。マスクローカルとの法人セキュリティ2点セットもショップ内でご案内しています。";
+        if (typeof dlg.showModal === "function") dlg.showModal();
+      }
+
+      document.querySelectorAll(".btn-pro-lock").forEach((btn) => {
+        btn.addEventListener("click", () => openProDialog(btn.getAttribute("data-pro-feature") || "overview"));
+      });
+      if ($("btnCloseProX")) $("btnCloseProX").addEventListener("click", () => dlg.close("close"));
+      if ($("btnCloseProDlg")) $("btnCloseProDlg").addEventListener("click", () => { if (dlg.open) dlg.close("close"); });
+      dlg.addEventListener("close", () => { dlg.returnValue = ""; });
+
+      if (!("closedBy" in HTMLDialogElement.prototype)) {
+        const outside = (e) => {
+          const r = dlg.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        let pressedOutside = false;
+        dlg.addEventListener("pointerdown", (e) => { pressedOutside = outside(e); });
+        dlg.addEventListener("pointerup", (e) => { if (pressedOutside && outside(e)) dlg.close("backdrop"); });
+      }
+    }
+    if ($("btnDismissProBar")) {
+      $("btnDismissProBar").addEventListener("click", () => {
+        proBarDismissed = true;
+        if ($("postRunProBar")) $("postRunProBar").hidden = true;
+      });
+    }
   }
 
 })();
